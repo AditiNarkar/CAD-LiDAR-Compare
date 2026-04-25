@@ -1,0 +1,8 @@
+assets/
+.ipynb_checkpoints/
+lidar-test-venv/
+output_lite/
+
+helper.txt
+
+*.ipynb
